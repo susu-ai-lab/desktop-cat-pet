@@ -1,0 +1,86 @@
+{
+  "image": "/assets/pet/spritesheet.png",
+  "frameWidth": 256,
+  "frameHeight": 256,
+  "sheetWidth": 1536,
+  "sheetHeight": 1536,
+  "interactionDurationMs": 2000,
+  "states": {
+    "idle": {
+      "row": 0,
+      "frames": [0, 1, 2, 3, 4, 5],
+      "fps": 4,
+      "loop": true
+    },
+    "blink": {
+      "row": 0,
+      "frames": [0, 3, 4, 5],
+      "fps": 4,
+      "loop": false,
+      "next": "idle"
+    },
+    "lookAround": {
+      "row": 0,
+      "frames": [0, 1, 2, 1, 0],
+      "fps": 4,
+      "loop": false,
+      "next": "idle"
+    },
+    "stretch": {
+      "row": 2,
+      "frames": [0, 1, 3, 4, 5],
+      "fps": 5,
+      "loop": false,
+      "next": "idle"
+    },
+    "sleepy": {
+      "row": 0,
+      "frames": [0, 3, 4, 3],
+      "fps": 2,
+      "loop": false,
+      "next": "idle"
+    },
+    "click": {
+      "row": 1,
+      "frames": [0, 1, 2, 3, 4, 5],
+      "fps": 10,
+      "loop": false,
+      "next": "idle"
+    },
+    "happy": {
+      "row": 2,
+      "frames": [0, 1, 2, 3, 4, 5],
+      "fps": 7,
+      "loop": false,
+      "next": "idle"
+    },
+    "cute": {
+      "row": 3,
+      "frames": [0, 1, 2, 3, 4, 5],
+      "fps": 7,
+      "loop": false,
+      "next": "idle"
+    },
+    "wave": {
+      "row": 2,
+      "frames": [0, 3, 4, 3, 5],
+      "fps": 8,
+      "loop": false,
+      "next": "idle"
+    },
+    "shy": {
+      "row": 4,
+      "frames": [0, 1, 2, 3, 4, 5],
+      "fps": 6,
+      "loop": false,
+      "next": "idle"
+    },
+    "annoyed": {
+      "row": 5,
+      "frames": [0, 1, 2, 3, 4, 5],
+      "fps": 9,
+      "loop": false,
+      "next": "idle"
+    }
+  }
+}

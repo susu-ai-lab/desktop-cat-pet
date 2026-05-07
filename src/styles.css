@@ -1,0 +1,64 @@
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: transparent;
+}
+
+body {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.app-shell {
+  display: grid;
+  width: 256px;
+  height: 256px;
+  overflow: hidden;
+  place-items: start;
+  background: transparent;
+  contain: strict;
+}
+
+.pet {
+  position: relative;
+  display: block;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  width: 256px;
+  height: 256px;
+  padding: 0;
+  border: 0;
+  margin: 0;
+  overflow: hidden;
+  appearance: none;
+  -webkit-appearance: none;
+  background-color: transparent;
+  line-height: 0;
+  cursor: grab;
+  contain: strict;
+  isolation: isolate;
+  touch-action: none;
+  -webkit-app-region: no-drag;
+}
+
+.pet:active {
+  cursor: grabbing;
+}
+
+.pet-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: block;
+  width: 256px;
+  height: 256px;
+  max-width: 256px;
+  max-height: 256px;
+  overflow: hidden;
+  user-select: none;
+  pointer-events: none;
+}

@@ -1,0 +1,22 @@
+node_modules/
+dist/
+.env
+.DS_Store
+assets/pet/debug-frames/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.cache
+
+# Editor files
+.vscode/
+.idea/
